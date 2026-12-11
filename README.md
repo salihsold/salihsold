@@ -29,4 +29,4 @@ I build mobile apps with **Flutter** and publish them on Google Play under my de
 
 ## Contact
 
-📧 buraak.salihh@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/burak-salih-er-a6a31b452/) · 📍 Malatya, Türkiye
+📧 salihsold@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/burak-salih-er-a6a31b452/) · 📍 Malatya, Türkiye
